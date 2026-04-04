@@ -1,7 +1,5 @@
 # Movie Recommendation System
 
-## README.md
-
 ### Project Overview
 This collaborative filtering-based recommendation system uses the Surprise library and SVD algorithm on the MovieLens 100k dataset. It predicts user ratings for unseen movies and suggests top recommendations. This project highlights recommendation systems, matrix factorization, and data handling with Pandas.
 
